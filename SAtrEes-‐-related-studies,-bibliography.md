@@ -1,4 +1,6 @@
 
+Machine learning approaches to forest species classification using spectral analysis [uses U-Net Convolutional Neural Network approach (CNN)] Environmental Monitoring and Assessment (2026) https://doi.org/10.1007/s10661-026-15130-6
+
 Short‐term effects of moderate severity disturbances on forest canopy structure (2023) https://research.fs.usda.gov/download/treesearch/66243.pdf
 
 Machine learning approaches to forest species classification using spectral analysis (march 2026)
