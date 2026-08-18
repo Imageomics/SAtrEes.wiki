@@ -1,4 +1,8 @@
 
+
+Machine learning approaches to forest species classification using spectral analysis (march 2026)
+https://link-springer-com.proxy.lib.ohio-state.edu/content/pdf/10.1007/s10661-026-15130-6.pdf?utm_source=clarivate&getft_integrator=clarivate
+
 Stand Type Identification Based on Hyperspectral and LiDAR Data (2021)
 http://www.linyekexue.net/CN/10.11707/j.1001-7488.20210511
 
