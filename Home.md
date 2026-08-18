@@ -1,4 +1,4 @@
-SAtrEes: map of study, workflow, data sources/links
+SAtrEes: map of study, [workflow](https://github.com/Imageomics/SAtrEes/blob/main/README.md), data sources/links
 
 HARV background data, see NEON doc = NEON.DOC.003884vB
 
