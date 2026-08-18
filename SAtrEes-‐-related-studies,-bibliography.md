@@ -1,0 +1,30 @@
+A Neuro-Symbolic Framework for Tree Crown Delineation and Tree Species Classification, Harmon et al 2024
+https://doi.org/10.3390/rs16234365
+
+[Individual canopy tree species maps for the National Ecological Observatory Network](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002700) Weinstein et al 2024
+Detailed maps of tree species can be used for forest analysis, biogeographic research and ecosystem monitoring. This study provides individual tree species maps for 24 sites in the United States National Ecological Observatory Network (NEON), covering 80 tree species and 100 million individuals.
+
+"Using over 40,000 individual tree stems as training data, we create landscape-level species predictions for over 100 million individual trees across 24 sites in the National Ecological Observatory Network (NEON). Using hierarchical multi-temporal models fine-tuned for each geographic area, we produce open-source data available as 1 km2 shapefiles with individual tree species prediction, as well as crown location, crown area, and height of 81 canopy tree species."
+
+https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002700
+
+Data Availability: 
+* The predictions, training data crops and shapefiles with predicted training crowns are available at https://zenodo.org/records/10926344. 
+* A web visualization is available to preview predictions over RGB imagery: https://visualize.idtrees.org/. 
+* A csv file per site was uploaded to Google Earth engine and a public link is available as a FeatureCollection. For example, ‘https://code.earthengine.google.com/?asset=users/benweinstein2010/RMNP ’ is the RMNP, Rocky Mountain National Park, predictions. For more on using NEON data and earth engine, see https://www.neonscience.org/resources/learning-hub/tutorials/intro-aop-gee-image-collections. 
+* The code used in this manuscript is available both as an archive resource on zenodo (https://zenodo.org/records/10689811) and as a github repository (https://github.com/weecology/DeepTreeAttention).
+
+
+
+
+from 2025 - NSF/NEON/NASA workshop (neonscience.org)
+[neonscience.org/resources/learning-hub/tutorials/download-explore-neon-data](https://www.neonscience.org/resources/learning-hub/tutorials/download-explore-neon-data)
+
+[Download and Explore NEON Data | NSF NEON | Open Data to Understand our Ecosystems](https://www.neonscience.org/resources/learning-hub/tutorials/download-explore-neon-data)This tutorial covers downloading NEON data, using the Data Portal and either the neonUtilities R package or the neonutilities Python package, as well as basic instruction in beginning to explore and work with the downloaded data, including guidance in navigating data documentation. 
+
+see also this research group at Univ.Florida = [idtrees.org](https://idtrees.org/)
+"Our group works across scale from individual trees to the continent and incorporates a variety of field and remote sensing data including National Ecological Observatory Network (NEON; [neonscience.org](http://neonscience.org/)) and USFS Forest Inventory and Analysis ([fia.fs.fed.us](https://www.fia.fs.fed.us/)).
+
+What we do:
+We are combining remote sensing imagery, large scale surveys, and data science methods, to help understand forests at scales from individual trees to entire continents. Our group will contribute to the following advancements
+([Read more about each of these aspects of our work on the Projects page](https://idtrees.org/products)):
