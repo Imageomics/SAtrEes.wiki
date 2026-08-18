@@ -3,7 +3,9 @@ has interactive map showing the AOP flight box, tower location, and sampling plo
 https://www.neonscience.org/field-sites/harv
 
 AOP Flight Plan Boundaries Design - 
-[[text](data.neonscience.org/api/v0/documents/NEON.DOC.001984vC?inline=true)]
+https://data.neonscience.org/api/v0/documents/NEON.DOC.001984vC?inline=true
 file contains AOPs for all NEON domains
-p. 9-13 Harvard Forest Only
+**p. 9-13 Harvard Forest Only**
+
+
 
