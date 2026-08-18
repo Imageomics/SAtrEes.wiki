@@ -17,6 +17,7 @@ flight survey area 234 km2
 Number of flight lines; flight line length; flight altitude (MSL)
 28 lines plus 1 cross strip; 21 km average length; 3900’-4100’ MSL
 
+Harvard Forest CTFS-ForestGEO Mapped Forest Plot since 2014:
+https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf253
 
 
-<img width="702" height="1048" alt="HARV airborne survey map" src="https://github.com/user-attachments/assets/6107bc34-2faf-4779-a58c-62d931e7a69d" />
