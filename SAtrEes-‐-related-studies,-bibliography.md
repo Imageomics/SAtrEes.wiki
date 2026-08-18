@@ -1,4 +1,5 @@
 
+Short‐term effects of moderate severity disturbances on forest canopy structure (2023) https://research.fs.usda.gov/download/treesearch/66243.pdf
 
 Machine learning approaches to forest species classification using spectral analysis (march 2026)
 https://link-springer-com.proxy.lib.ohio-state.edu/content/pdf/10.1007/s10661-026-15130-6.pdf?utm_source=clarivate&getft_integrator=clarivate
