@@ -1,3 +1,7 @@
+
+Stand Type Identification Based on Hyperspectral and LiDAR Data (2021)
+http://www.linyekexue.net/CN/10.11707/j.1001-7488.20210511
+
 A Neuro-Symbolic Framework for Tree Crown Delineation and Tree Species Classification, Harmon et al 2024
 https://doi.org/10.3390/rs16234365
 
