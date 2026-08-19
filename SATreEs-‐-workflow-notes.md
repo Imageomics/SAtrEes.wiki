@@ -1,11 +1,3 @@
-North boundary (north blob)
 
-stand level RGB data (airborne, 2022)
-
-stand level disturbance data
-
-data.neonscience.org = HARV (site 1)
-
-Terrestrial Observation System (TOS) Site Characterization Report: Domain 01
-NEON.DOC.003884vB
-
+Jake Beattie's workflow sketch, 18 Aug 2026
+<img width="2452" height="1969" alt="work flow " src="https://github.com/user-attachments/assets/bbd0c033-f252-4bbb-8970-e6e49c6bef73" />
