@@ -33,6 +33,9 @@ https://ark.digitalcommonwealth.org/ark:/50959/qv33sz946
 - Historical maps of Harvard Forest - **Prospect Hill Tract, Natural disturbance map**; highly detailed and ordered map listing type, acreage, and date. Examples: fires, snow, ice, wind, tornado (!! two, 1972, 1984)
 https://ark.digitalcommonwealth.org/ark:/50959/qv33t212h
 
+
+***
+
 # FORESTRY TECHNICAL TERMS / GLOSSARIES
 
 - USDA reforestation glossary; https://www.fs.usda.gov/restoration/reforestation/glossary.shtml
