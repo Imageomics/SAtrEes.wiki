@@ -1,6 +1,10 @@
 
 **CHMv2: Improvements in Global Canopy Height Mapping using DINOv3**
-abstract - _Accurate canopy height information is essential for quantifying forest carbon, monitoring restoration and degradation, and assessing habitat structure, yet high-fidelity measurements from airborne laser scanning (ALS) remain unevenly available globally. Here we present CHMv2, a global, meter-resolution canopy height map derived from high-resolution optical satellite imagery using a depth-estimation model built on DINOv3 and trained against ALS canopy height models. Compared to existing products, CHMv2 substantially improves accuracy, reduces bias in tall forests, and better preserves fine-scale structure such as canopy edges and gaps. These gains are enabled by a large expansion of geographically diverse training data, automated data curation and registration, and a loss formulation and data sampling strategy tailored to canopy height distributions. We validate CHMv2 against independent ALS test sets and against tens of millions of GEDI and ICESat-2 observations, demonstrating consistent performance across major forest biomes._
+press release/overview
+https://ai.meta.com/blog/world-resources-institute-dino-canopy-height-maps-v2/?utm_source=linkedin&utm_medium=organic_social&utm_content=video&utm_campaign=canopyheights
+
+[2026-03-10] The [Canopy Height Maps v2 (CHMv2) model](https://arxiv.org/abs/2603.06382) and inference code are now available (more details on downloading the model weights and using the code [here](https://github.com/Imageomics/SAtrEes/wiki/SAtrEes-%E2%80%90-related-studies%2C-bibliography/_edit#canopy-height-maps-v2-chmv2)). The model weights are also available in [Hugging Face Hub](https://huggingface.co/facebook/dinov3-vitl16-chmv2-dpt-head) and [supported](https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/chmv2.md) by the Hugging Face [Transformers](https://huggingface.co/docs/transformers/index) library. Building on our original high-resolution canopy height maps released in 2024, CHMv2 delivers substantial improvements in accuracy, detail, and global consistency by leveraging DINOv3.
+DOI for the CHMv2 paper
 https://doi.org/10.48550/arXiv.2603.06382
 
 https://www.sciencedirect.com/science/article/pii/S003442572300439X?via%3Dihub
