@@ -3,9 +3,18 @@
 press release/overview
 https://ai.meta.com/blog/world-resources-institute-dino-canopy-height-maps-v2/?utm_source=linkedin&utm_medium=organic_social&utm_content=video&utm_campaign=canopyheights
 
-[2026-03-10] The [Canopy Height Maps v2 (CHMv2) model](https://arxiv.org/abs/2603.06382) and inference code are now available (more details on downloading the model weights and using the code [here](https://github.com/Imageomics/SAtrEes/wiki/SAtrEes-%E2%80%90-related-studies%2C-bibliography/_edit#canopy-height-maps-v2-chmv2)). The model weights are also available in [Hugging Face Hub](https://huggingface.co/facebook/dinov3-vitl16-chmv2-dpt-head) and [supported](https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/chmv2.md) by the Hugging Face [Transformers](https://huggingface.co/docs/transformers/index) library. Building on our original high-resolution canopy height maps released in 2024, CHMv2 delivers substantial improvements in accuracy, detail, and global consistency by leveraging DINOv3.
-DOI for the CHMv2 paper
-https://doi.org/10.48550/arXiv.2603.06382
+**DOIs for the CHMv2 paper**
+arXiv: Brandt, J., Yi, S., Tolan, J. et al. CHMv2: Improvements in Global Canopy Height Mapping using DINOv3. Sci Data (2026). https://doi.org/10.1038/s41597-026-07882-0
+
+**below published 28 July 2026**
+Brandt, J., Yi, S., Tolan, J. et al. CHMv2: Improvements in Global Canopy Height Mapping using DINOv3. Sci Data (2026). https://doi.org/10.1038/s41597-026-07882-0
+
+[2026-03-10] **The [Canopy Height Maps v2 (CHMv2) model**](https://arxiv.org/abs/2603.06382) and inference code are now available (more details on downloading the model weights and using the code [here](https://github.com/Imageomics/SAtrEes/wiki/SAtrEes-%E2%80%90-related-studies%2C-bibliography/_edit#canopy-height-maps-v2-chmv2)). The model weights are also available in [Hugging Face Hub](https://huggingface.co/facebook/dinov3-vitl16-chmv2-dpt-head) and [supported](https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/chmv2.md) by the Hugging Face [Transformers](https://huggingface.co/docs/transformers/index) library. Building on our original high-resolution canopy height maps released in 2024, CHMv2 delivers substantial improvements in accuracy, detail, and global consistency by leveraging DINOv3.
+
+
+
+
+
 
 https://www.sciencedirect.com/science/article/pii/S003442572300439X?via%3Dihub
 
