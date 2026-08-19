@@ -26,16 +26,9 @@ Data Availability:
 * The code used in this manuscript is available both as an archive resource on zenodo (https://zenodo.org/records/10689811) and as a github repository (https://github.com/weecology/DeepTreeAttention).
 
 
-
-
-from 2025 - NSF/NEON/NASA workshop (neonscience.org)
-[neonscience.org/resources/learning-hub/tutorials/download-explore-neon-data](https://www.neonscience.org/resources/learning-hub/tutorials/download-explore-neon-data)
-
-[Download and Explore NEON Data | NSF NEON | Open Data to Understand our Ecosystems](https://www.neonscience.org/resources/learning-hub/tutorials/download-explore-neon-data)This tutorial covers downloading NEON data, using the Data Portal and either the neonUtilities R package or the neonutilities Python package, as well as basic instruction in beginning to explore and work with the downloaded data, including guidance in navigating data documentation. 
-
 see also this research group at Univ.Florida = [idtrees.org](https://idtrees.org/)
 "Our group works across scale from individual trees to the continent and incorporates a variety of field and remote sensing data including National Ecological Observatory Network (NEON; [neonscience.org](http://neonscience.org/)) and USFS Forest Inventory and Analysis ([fia.fs.fed.us](https://www.fia.fs.fed.us/)).
 
 What we do:
-We are combining remote sensing imagery, large scale surveys, and data science methods, to help understand forests at scales from individual trees to entire continents. Our group will contribute to the following advancements
+We are combining remote sensing imagery, large scale surveys, and data science methods, to help understand forests at scales from individual trees to entire continents. Our group will contribute to the following advancements"
 ([Read more about each of these aspects of our work on the Projects page](https://idtrees.org/products)):
