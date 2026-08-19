@@ -1,5 +1,5 @@
-NEON field site page for Harvard Forest (HARV) - 
-has interactive map showing the AOP flight box, tower location, and sampling plots
+# NEON field site page for Harvard Forest (HARV)  
+interactive map showing the AOP flight box, tower location, and sampling plots
 https://www.neonscience.org/field-sites/harv
 
 AOP Flight Plan Boundaries Design - 
@@ -17,9 +17,12 @@ flight survey area 234 km2
 Number of flight lines; flight line length; flight altitude (MSL)
 28 lines plus 1 cross strip; 21 km average length; 3900’-4100’ MSL
 
+***
+
+
+# MAPS
 Harvard Forest CTFS-ForestGEO Mapped Forest Plot since 2014:
 https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf253
-
 
 Historical maps of Harvard Forest -  1938 hurricane damage
 https://ark.digitalcommonwealth.org/ark:/50959/qv33sz946
