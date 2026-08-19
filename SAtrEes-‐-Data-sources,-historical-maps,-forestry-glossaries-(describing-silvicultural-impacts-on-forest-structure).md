@@ -24,9 +24,12 @@ Number of flight lines; flight line length; flight altitude (MSL)
 Harvard Forest CTFS-ForestGEO Mapped Forest Plot since 2014:
 https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=hf253
 
-Historical maps of Harvard Forest -  1938 hurricane damage
+### Historical maps of Harvard Forest -  1938 hurricane damage
 https://ark.digitalcommonwealth.org/ark:/50959/qv33sz946
 
-Historical maps of Harvard Forest -  Harvard Forest 1963 Prospect Hill, Tom Swamp and Slab City Tracks Operations Map based on 1956 figures; polygons hand-drawn on map show forest types (hardwood, softwood, mixed) and hatching indicates salvage logging locations
+### Historical maps of Harvard Forest -  Harvard Forest 1963 Prospect Hill, Tom Swamp and Slab City Tracks Operations Map based on 1956 figures; polygons hand-drawn on map show forest types (hardwood, softwood, mixed) and hatching indicates salvage logging locations
 https://ark.digitalcommonwealth.org/ark:/50959/qv33sz946
+
+### Historical maps of Harvard Forest - Prospect Hill Tract, Natural disturbance map; highly detailed and ordered map listing type, acreage, and date. Examples: fires, snow, ice, wind, tornado (!! two, 1972, 1984)
+https://ark.digitalcommonwealth.org/ark:/50959/qv33t212h
 
